@@ -12,6 +12,9 @@ spec:
     repoURL: https://github.com/Shivaji1487/gitops-pipeline11.git
     targetRevision: main
     path: helm
+    helm:
+      valueFiles:
+        - prod-values.yaml
 
   destination:
     server: https://kubernetes.default.svc

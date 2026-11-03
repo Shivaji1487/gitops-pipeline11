@@ -1,8 +1,15 @@
+replicaCount: 1
+
+image:
+  repository: sshivaji555/pipeline11java-app
+  tag: "50"
+  pullPolicy: Always
+
 namespace: bank-dev-v11
 
 storage:
-  pvName: pipeline11java-dev-pv
-  pvcName: pipeline11java-dev-pvc
+  pvName: pipeline11-dev-pv
+  pvcName: pipeline11-dev-pvc
   capacity: 500Mi
   storageClassName: manual
-  hostPath: /srv/pipeline11java-dev.pv
+  hostPath: /srv/pipeline11-dev.pv

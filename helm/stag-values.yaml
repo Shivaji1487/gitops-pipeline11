@@ -1,8 +1,15 @@
-namespace: bank-staging-v11
+replicaCount: 1
+
+image:
+  repository: sshivaji555/pipeline11java-app
+  tag: "50"
+  pullPolicy: Always
+
+namespace: bank-stage-v11
 
 storage:
-  pvName: pipeline11java-staging-pv
-  pvcName: pipeline11java-staging-pvc
+  pvName: pipeline11-stage-pv
+  pvcName: pipeline11-stage-pvc
   capacity: 500Mi
   storageClassName: manual
-  hostPath: /srv/pipeline11java-staging.pv
+  hostPath: /srv/pipeline11-stage.pv
