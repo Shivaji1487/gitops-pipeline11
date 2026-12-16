@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: sshivaji555/pipeline11java-app
-  tag: '53'
+  tag: '54'
   pullPolicy: Always
 
 service:
